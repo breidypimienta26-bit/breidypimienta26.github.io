@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Feliz Cumpleaños Princesita</title>
+
+<style>
+
+body{
+background: linear-gradient(#ff9ecf,#ffd6ec);
+font-family: Arial;
+text-align:center;
+color:white;
+padding:40px;
+}
+
+h1{
+font-size:50px;
+}
+
+.carta{
+background:white;
+color:#444;
+padding:30px;
+border-radius:15px;
+max-width:700px;
+margin:auto;
+box-shadow:0px 10px 20px rgba(0,0,0,0.2);
+}
+
+.poema{
+margin-top:40px;
+font-style:italic;
+}
+
+.corazon{
+position:fixed;
+top:-10px;
+color:red;
+animation: caer 5s linear infinite;
+}
+
+@keyframes caer{
+0%{transform:translateY(-10px);}
+100%{transform:translateY(100vh);}
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🎂 Feliz cumpleaños mi princesita hermosa 💗</h1>
+
+<div class="carta">
+
+<p>
+Hoy cumple años una persona muy especial para mí: Alondra.
+</p>
+
+<p>
+Amo lo dulce que eres conmigo, cómo te preocupas por mi bienestar incluso cuando soy porfiado.
+Amo tu personalidad, tu sonrisa, tu risa, tu pelo y esos ojitos preciosos que tanto me gustan.
+</p>
+
+<p>
+También amo todos los momentos que compartimos juntos: cuando jugamos Repo, Roblox,
+cuando hablamos por llamada o videollamada y sentimos esa conexión tan bonita.
+</p>
+
+<p>
+Uno de mis recuerdos favoritos siempre será cuando vimos juntos It: Welcome to Derry,
+porque compartir ese momento contigo lo hizo mucho más especial.
+</p>
+
+<p>
+Hoy que cumples 21 años solo quiero desearte felicidad,
+que cumplas todos tus sueños y que nunca pierdas esa forma tan hermosa de ser.
+</p>
+
+<p>
+Gracias por estos casi 8 meses juntos.
+Espero que podamos seguir creando muchos recuerdos más.
+</p>
+
+<p><b>Te quiero muchísimo, mi princesita hermosa.</b></p>
+
+</div>
+
+<div class="poema">
+
+<h2>Un pequeño poema para ti</h2>
+
+<p>
+Entre millones de estrellas en el cielo<br>
+la vida decidió cruzar tu camino con el mío,<br>
+y desde ese momento entendí<br>
+que algunas personas llegan para iluminarlo todo.<br><br>
+
+Tu sonrisa arregla mis días difíciles,<br>
+tu risa se queda en mi mente<br>
+como una canción bonita que nunca quiero olvidar.<br><br>
+
+Hoy cumples 21 años,<br>
+y aunque la distancia exista,<br>
+mi corazón siempre encuentra el camino hacia ti.<br><br>
+
+Feliz cumpleaños, Alondra.<br>
+Mi princesita hermosa 💗
+</p>
+
+</div>
+
+<script>
+
+function crearCorazon(){
+const corazon = document.createElement("div")
+corazon.classList.add("corazon")
+corazon.innerHTML="❤"
+corazon.style.left=Math.random()*100+"vw"
+corazon.style.fontSize=(Math.random()*20+10)+"px"
+document.body.appendChild(corazon)
+
+setTimeout(()=>{corazon.remove()},5000)
+}
+
+setInterval(crearCorazon,300)
+
+</script>
+
+</body>
+</html>
